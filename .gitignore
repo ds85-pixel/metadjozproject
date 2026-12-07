@@ -1,0 +1,18 @@
+node_modules
+dist
+.wrangler
+.dev.vars
+*.local
+scripts/.cache
+
+# 개발 중 브라우저 스크린샷 (로컬 전용)
+screenshots/
+# 빌드 캐시·배포 설정
+tsconfig.tsbuildinfo
+.vercel
+.env*
+.claude/settings.local.json
+*.log
+
+.vercel
+.env*
