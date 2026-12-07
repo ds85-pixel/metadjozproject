@@ -32,5 +32,3 @@ src/
   ui/ShareButton.tsx    공유 버튼
   ui/WeatherChip.tsx    날씨 표시 칩
 ```
-
-※ 일부 파일만 포함했으므로 그대로 빌드되지 않는다. 전체 동작은 배포 주소에서 확인할 수 있다.
